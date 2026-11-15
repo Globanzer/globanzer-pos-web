@@ -1,387 +1,354 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Globanzer POS — Tu negocio, a un mensaje de distancia</title>
-  <meta name="description" content="Globanzer POS: punto de venta e inventario para tu tienda en Venezuela. Manejas tu negocio escribiéndole a Banzi, tu asistente con IA, desde el teléfono. Precios en USD y bolívares con la tasa BCV del día.">
-  <meta name="theme-color" content="#0B0D12">
-  <link rel="icon" type="image/png" href="assets/img/logo.png">
-  <link rel="apple-touch-icon" href="assets/img/logo.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Globanzer POS — Tu negocio, a un mensaje de distancia</title>
+<meta name="description" content="Globanzer POS: punto de venta e inventario para tu tienda en Venezuela. Manejas tu negocio escribiéndole a Banzi, tu asistente con IA, desde el teléfono. Precios en USD y bolívares con la tasa BCV del día.">
+<meta name="theme-color" content="#F4F2EC">
+<link rel="icon" type="image/png" href="assets/img/logo.png">
 
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_VE">
-  <meta property="og:site_name" content="Globanzer POS">
-  <meta property="og:title" content="Globanzer POS — Tu negocio, a un mensaje de distancia">
-  <meta property="og:description" content="Escríbele a tu asistente con IA. Así de simple. Inventario, ventas, fiado y cierre de caja desde tu teléfono.">
-  <meta property="og:image" content="assets/img/foto_tienda.jpg">
-  <meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_VE">
+<meta property="og:site_name" content="Globanzer POS">
+<meta property="og:title" content="Globanzer POS — Tu negocio, a un mensaje de distancia">
+<meta property="og:description" content="Escríbele a tu asistente con IA. Así de simple. Inventario, ventas, fiado y cierre de caja desde tu teléfono.">
+<meta property="og:image" content="assets/img/foto_tienda.jpg">
+<meta name="twitter:card" content="summary_large_image">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="preload" as="image" href="assets/img/foto_tienda.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Geist:wght@400..700&display=swap">
+<link rel="stylesheet" href="assets/estilo.css">
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <!-- ============ HEADER ============ -->
-  <header class="site-header" id="top">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Globanzer POS, ir al inicio">
-        <img src="assets/img/logo.png" alt="" width="40" height="40">
-        <span>Globanzer <b>POS</b></span>
-      </a>
-      <nav class="main-nav" aria-label="Secciones">
-        <ul>
-          <li><a href="#como-funciona">Cómo funciona</a></li>
-          <li><a href="#funciones">Funciones</a></li>
-          <li><a href="#caja">La caja</a></li>
-          <li><a href="#globi">Globi</a></li>
-          <li><a href="#precios">Precios</a></li>
-        </ul>
-      </nav>
-      <div class="header-ctas">
-        <a class="btn btn-ghost btn-sm btn-ficha" href="formulario.html">Ficha en línea</a>
-        <a class="btn btn-wa btn-sm" href="https://wa.me/584245927067" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-          <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-          <span>WhatsApp</span>
-        </a>
+<!-- Íconos (se usan con <use>) -->
+<svg class="sr" aria-hidden="true" focusable="false">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></symbol>
+  <symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></symbol>
+  <symbol id="i-cuaderno" viewBox="0 0 24 24"><path d="M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6z"/><path d="M9 3v18"/><path d="M12 8h3M12 12h3"/></symbol>
+  <symbol id="i-barras" viewBox="0 0 24 24"><path d="M5 20v-8M10 20V5M15 20v-6M20 20V9"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-atras" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-globo" viewBox="0 0 24 24"><path d="M12 4.5c4.7 0 8.5 3.1 8.5 7s-3.8 7-8.5 7c-1 0-2-.1-2.9-.4L4.5 20l1.3-3.4C4.6 15.3 3.5 13.5 3.5 11.5c0-3.9 3.8-7 8.5-7z"/></symbol>
+  <symbol id="i-instala" viewBox="0 0 24 24"><path d="M12 3.5v10M8 9.5l4 4 4-4"/><path d="M4.5 15.5v4h15v-4"/></symbol>
+  <symbol id="i-una" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10.8 9.4l1.7-1.2V16"/></symbol>
+  <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4"/><path d="M9 13.2l1.4-1V17M13.4 12.2h2.6M13.4 12.2l-.3 2.3c.9-.5 2.9-.3 2.9 1.2 0 1.6-2.1 1.9-3 1.1"/></symbol>
+  <symbol id="i-cajas" viewBox="0 0 24 24"><rect x="2.5" y="10.5" width="8.5" height="9" rx="1.6"/><rect x="13" y="10.5" width="8.5" height="9" rx="1.6"/><path d="M4.5 10.5v-3h4.5v3M15 10.5v-3h4.5v3M5 15h3.5M15.5 15H19"/></symbol>
+</svg>
+
+<div class="progreso" aria-hidden="true"></div>
+
+<header class="barra">
+  <a class="marca" href="#arriba"><img src="assets/img/logo.png" alt="" width="30" height="30"><span>Globanzer POS</span></a>
+  <a class="btn btn-tinta btn-chico" href="#empieza">Empieza</a>
+</header>
+
+<!-- Botón flotante de WhatsApp: acompaña toda la navegación -->
+<a class="wa-flota" href="https://wa.me/584245927067?text=Hola%20Globi" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<main>
+
+  <!-- 1. Arriba -->
+  <section class="hero" id="arriba" aria-label="Arriba">
+    <div class="hero-media" role="img" aria-label="En un comercio mediano, de día, el dueño mira su teléfono y Banzi saluda a su lado">
+      <video class="hero-video" muted playsinline preload="auto" poster="assets/img/arriba-comercio-portada.webp" disablepictureinpicture disableremoteplayback aria-hidden="true">
+        <source src="assets/video/arriba-comercio.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="hero-copy">
+      <h1 class="titulo" data-palabras>Tu negocio tiene un aliado.</h1>
+      <p class="bajada">Banzi carga tu inventario, cobra en bolívares y en dólares y te ayuda a cerrar la caja, desde tu teléfono.</p>
+      <div class="acciones">
+        <a class="btn btn-azul" href="#empieza">Empieza</a>
+        <a class="btn btn-claro" href="https://wa.me/584245927067?text=Hola%20Globi" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-globo"/></svg>Habla con Globi</a>
       </div>
     </div>
-  </header>
 
-  <main id="contenido">
+    <div class="hero-flota" aria-hidden="true">
+      <!-- en el teléfono -->
+      <div class="chip-ui chip-a solo-movil" data-prof="1.3"><span class="ok"><svg><use href="#i-check"/></svg></span>Inventario al día</div>
+      <div class="chip-ui chip-b solo-movil" data-prof="0.8"><span class="seg"><b>Bs.</b><b class="on">$</b></span></div>
+      <div class="chip-ui chip-c solo-movil" data-prof="1.7">sí</div>
 
-    <!-- ============ HERO ============ -->
-    <section class="hero photo-sec" id="hero" aria-labelledby="hero-title">
-      <div class="photo-bg">
-        <img src="assets/img/foto_tienda.jpg" alt="Dueño de una tienda de repuestos mediana y bien surtida, sonriendo mientras revisa su teléfono junto a las cajas" width="1376" height="768" fetchpriority="high" decoding="async">
+      <!-- en la computadora -->
+      <div class="panel mini mini-1 solo-escritorio" data-prof="1.3">
+        <div class="p-cab"><span class="p-ico"><svg><use href="#i-doc"/></svg></span>Factura<span class="p-meta">12 productos</span></div>
+        <div class="mini-filas"><i style="--w:78%"></i><i style="--w:62%"></i><i style="--w:70%"></i></div>
+        <div class="p-pie"><span>9 se suman · 3 nuevos</span><span class="ok"><svg><use href="#i-check"/></svg></span></div>
       </div>
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Punto de venta + inventario para tu tienda</p>
-          <h1 id="hero-title" class="hero-title">Tu negocio, <span class="grad">a un mensaje de distancia.</span></h1>
-          <p class="lead">Escríbele a tu asistente con IA. Así de simple. Con <strong>Banzi</strong> manejas inventario, ventas, precios, fiado y el cierre de caja desde tu teléfono, conversando por Discord.</p>
-          <div class="cta-row">
-            <a class="btn btn-wa" href="https://wa.me/584245927067" target="_blank" rel="noopener">
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-              Escríbenos por WhatsApp
-            </a>
-            <a class="btn btn-ghost" href="#como-funciona">Cómo funciona</a>
-          </div>
-          <ul class="hero-points">
-            <li>Nada se guarda hasta que digas sí.</li>
-            <li>Precios en USD y Bs con la tasa BCV del día.</li>
-          </ul>
-        </div>
+      <div class="panel mini mini-2 solo-escritorio" data-prof="0.9">
+        <div class="p-cab"><span class="p-ico"><svg><use href="#i-bolsa"/></svg></span>Venta</div>
+        <div class="p-total">6,50 $</div>
+        <div class="pagos"><span class="pago"><b>Bs.</b><span class="ok"><svg><use href="#i-check"/></svg></span></span><span class="pago"><b>$</b><span class="ok"><svg><use href="#i-check"/></svg></span></span></div>
+      </div>
+      <div class="panel mini mini-3 solo-escritorio" data-prof="1.7">
+        <div class="p-cab"><span class="p-ico"><svg><use href="#i-cuaderno"/></svg></span>Fiado<span class="p-meta">abono</span></div>
+        <div class="barra-fiado"><i style="width:25%"></i></div>
+      </div>
+      <div class="panel mini mini-4 solo-escritorio" data-prof="1.1">
+        <div class="p-cab"><span class="p-ico"><svg><use href="#i-barras"/></svg></span>Cierre del día</div>
+        <div class="graf"><i style="--h:38%"></i><i style="--h:56%"></i><i style="--h:44%"></i><i style="--h:72%"></i><i style="--h:60%"></i><i class="hoy" style="--h:88%"></i></div>
+        <div class="p-pie"><span>Cuadra</span><span class="ok"><svg><use href="#i-check"/></svg></span></div>
+      </div>
+    </div>
+  </section>
 
-        <div class="hero-visual">
-          <div class="phone" role="img" aria-label="Ejemplo de conversación con Banzi en el teléfono: el dueño pregunta cuánto vendió hoy, Banzi responde 312,40 USD en 18 ventas; luego anota un fiado de Pedro por 24,00 USD y lo guarda solo cuando el dueño dice sí.">
-            <div class="phone-frame">
-              <span class="phone-btn btn-action" aria-hidden="true"></span>
-              <span class="phone-btn btn-vol-up" aria-hidden="true"></span>
-              <span class="phone-btn btn-vol-down" aria-hidden="true"></span>
-              <span class="phone-btn btn-power" aria-hidden="true"></span>
-              <div class="phone-screen">
-                <div class="phone-display">
-                  <div class="phone-status" aria-hidden="true">
-                    <span class="status-time">6:45</span>
-                    <span class="phone-island"></span>
-                    <span class="status-icons">
-                      <svg class="status-signal" viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
-                      <svg class="status-battery" viewBox="0 0 27 13"><rect class="bat-shell" x="0.5" y="0.5" width="23" height="12" rx="3.5"/><rect x="2.5" y="2.5" width="14" height="8" rx="1.8"/><path class="bat-tip" d="M25 4.5v4a2 2 0 0 0 0-4z"/></svg>
-                    </span>
-                  </div>
-                  <div class="chat-head">
-                    <span class="chat-avatar">B</span>
-                    <div><b>Banzi</b><small>asistente con IA · en línea</small></div>
-                  </div>
-                  <ol class="chat" aria-hidden="true">
-                    <li class="msg me" data-type="¿Cuánto vendí hoy?"><span>¿Cuánto vendí hoy?</span></li>
-                    <li class="msg bot"><span>Hoy: <b>312,40 USD</b> en 18 ventas.</span></li>
-                    <li class="msg me" data-type="Pedro se llevó 2 galones de pintura. Anótalo por cobrar."><span>Pedro se llevó 2 galones de pintura. Anótalo por cobrar.</span></li>
-                    <li class="msg bot card-msg">
-                      <div class="mini-card">
-                        <small>Fiado · por confirmar</small>
-                        <p>Pedro · 2 galones <b>24,00 USD</b></p>
-                        <p class="ask">¿Lo anoto?</p>
-                      </div>
-                    </li>
-                    <li class="msg me" data-type="Sí"><span>Sí</span></li>
-                    <li class="msg bot ok"><span>Listo, anotado por cobrar a Pedro.</span></li>
-                  </ol>
-                  <div class="chat-input"><span class="chat-typed">Escribe a Banzi…</span><span class="send" aria-hidden="true"></span></div>
-                  <span class="phone-home" aria-hidden="true"></span>
-                </div>
-                <span class="phone-glass" aria-hidden="true"></span>
-              </div>
+  <!-- 1b. La entrega: las frases salen con el scroll y Banzi trae el teléfono -->
+  <section class="entrega" id="asistente" aria-label="Tu súper asistente, 24/7">
+    <div class="ent-pantalla" aria-hidden="true"><img src="assets/img/pantalla-dueno.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+    <div class="ent-media" role="img" aria-label="Banzi camina hacia ti y te entrega el teléfono, con su conversación en la pantalla">
+      <video class="ent-video" muted playsinline preload="auto" poster="assets/img/entrega-inicio.webp" data-final="assets/img/entrega-final.webp" disablepictureinpicture disableremoteplayback aria-hidden="true">
+        <source src="assets/video/entrega-banzi.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="ent-frases">
+      <p class="ent-frase">La forma de llevar tu inventario ya cambió.</p>
+      <p class="ent-frase">En Globanzer POS creamos un sistema inteligente y simple para ti.</p>
+      <p class="ent-frase">Lleva tu negocio a otro nivel con nuestra IA en la nube.</p>
+      <p class="ent-frase">Tu súper asistente, 24/7.</p>
+    </div>
+  </section>
+
+  <!-- 2. Banzi en tu teléfono -->
+  <section class="telefono" id="telefono" aria-label="Banzi en tu teléfono">
+    <div class="fondo" aria-hidden="true"><img src="assets/img/fondo-mostrador.webp" alt="" loading="lazy" decoding="async"><i class="velo"></i></div>
+    <h2 class="frase-tel">
+      <span class="paso" data-paso="1">Una foto.</span>
+      <span class="paso" data-paso="2">Un <em class="si">sí</em>.</span>
+      <span class="paso" data-paso="3">Listo.</span>
+    </h2>
+    <p class="sr">Conversación: el dueño le manda a Banzi la foto de una factura. Banzi: «Leí la factura: 12 productos. 9 ya los tienes y se suman; 3 son nuevos. ¿Los cargo?». El dueño: «sí». Banzi: «Listo, cargados los 12. Tu inventario ya está al día.»</p>
+
+    <div class="tel-escena">
+      <div class="tel-3d">
+        <div class="tel">
+          <div class="chat" aria-hidden="true">
+            <div class="chat-estado"><span data-hora>9:41</span><span class="chat-iconos"><i></i><i></i><i></i><b></b></span></div>
+            <div class="chat-cabeza">
+              <svg class="chat-atras"><use href="#i-atras"/></svg>
+              <img src="assets/img/banzi-avatar.webp" alt="" width="40" height="40">
+              <div class="chat-quien"><b>Banzi</b><small>en línea</small></div>
+            </div>
+            <div class="chat-msgs">
+              <div class="msg dueno foto" data-paso-chat="1"><img src="assets/img/factura-foto.webp" alt="" width="420" height="560"></div>
+              <div class="escribiendo" data-paso-chat="2" data-solo><i></i><i></i><i></i></div>
+              <div class="msg banzi" data-paso-chat="3" data-escribe="0.34,0.47">Leí la factura: 12 productos. 9 ya los tienes y se suman; 3 son nuevos. ¿Los cargo?</div>
+              <div class="msg dueno si-msg" data-paso-chat="5">sí</div>
+              <div class="escribiendo" data-paso-chat="6" data-solo><i></i><i></i><i></i></div>
+              <div class="msg banzi" data-paso-chat="7" data-escribe="0.80,0.90">Listo, cargados los 12. Tu inventario ya está al día.</div>
+            </div>
+            <div class="chat-entrada">
+              <button class="chat-si" type="button" tabindex="-1" hidden>sí</button>
+              <span class="campo">Mensaje</span>
+              <span class="enviar"><svg><use href="#i-flecha"/></svg></span>
             </div>
           </div>
+          <img class="tel-foto" src="assets/img/telefono-mano.webp" alt="Una mano sostiene un teléfono con la conversación con Banzi" width="1000" height="1409">
         </div>
       </div>
-      <a class="scroll-hint" href="#como-funciona" aria-label="Bajar a Cómo funciona"><span></span></a>
-    </section>
-
-    <!-- ============ CÓMO FUNCIONA ============ -->
-    <section class="how photo-sec" id="como-funciona" aria-labelledby="how-title">
-      <div class="photo-bg">
-        <img src="assets/img/foto_factura.jpg" alt="Manos de un comerciante tomando con el teléfono una foto a una factura de papel sobre un mesón de madera" width="1376" height="768" loading="lazy" decoding="async">
-      </div>
-      <div class="wrap how-grid">
-        <div class="how-copy">
-          <p class="eyebrow">Cómo funciona</p>
-          <h2 id="how-title">Sube inventario con una foto</h2>
-          <p class="sub">No sufras más por el manejo de inventario. Llega la mercancía, tomas la foto y listo.</p>
-          <ol class="steps">
-            <li class="step">
-              <span class="step-n">1</span>
-              <div><h3>Envías la foto de la factura</h3><p>Le mandas a Banzi la foto de la factura de tu proveedor, desde el teléfono.</p></div>
-            </li>
-            <li class="step">
-              <span class="step-n">2</span>
-              <div><h3>Banzi te muestra la ficha</h3><p>Lee la factura y te muestra una ficha con el resumen de lo que va a cargar, para que la revises.</p></div>
-            </li>
-            <li class="step">
-              <span class="step-n">3</span>
-              <div><h3>Dices “sí” y queda cargado</h3><p>Si todo está bien, respondes “sí” y el inventario queda actualizado. Si no, lo corriges antes.</p></div>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ FUNCIONES ============ -->
-    <section class="features" id="funciones" aria-labelledby="feat-title">
-      <div class="wrap">
-        <header class="sec-head">
-          <p class="eyebrow">Funciones</p>
-          <h2 id="feat-title">Todo lo que haces hablando</h2>
-          <p class="sub">Pregúntale cuánto hay y cuánto vendiste. Escribes como le escribirías a tu encargado.</p>
-        </header>
-        <ul class="cards">
-          <li class="card">
-            <span class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></span>
-            <h3>Existencias y ventas</h3>
-            <p>“¿Cuántos filtros de aceite me quedan?” “¿Cuánto vendí esta semana?” Banzi te responde al momento.</p>
-          </li>
-          <li class="card">
-            <span class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L3 13V3h10l7.6 7.6a2 2 0 010 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
-            <h3>Precios y descuentos</h3>
-            <p>Cambia precios o aplica un descuento escribiéndolo. Banzi te muestra el cambio antes de guardarlo.</p>
-          </li>
-          <li class="card">
-            <span class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12a2 2 0 012 2v14l-4-2-4 2-4-2-4 2V6a2 2 0 012-2z" transform="translate(1 0)"/><path d="M9 9h6M9 13h4"/></svg></span>
-            <h3>Fiado y abonos</h3>
-            <p>Anota lo que se llevan por cobrar y registra los abonos. Siempre sabes quién te debe y cuánto.</p>
-          </li>
-          <li class="card">
-            <span class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h11l-3-3M17 17H6l3 3"/></svg></span>
-            <h3>Tasa BCV del día</h3>
-            <p>Tus precios en USD y en bolívares con la tasa oficial del BCV del día, sin hacer cuentas a mano.</p>
-          </li>
-          <li class="card">
-            <span class="card-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="10" width="18" height="10" rx="2"/><path d="M6 10V6a2 2 0 012-2h8a2 2 0 012 2v4"/><path d="M9 15l2 2 4-4"/></svg></span>
-            <h3>Cierre de caja</h3>
-            <p>Cierra la caja con un sí. Banzi te muestra el resumen del día y lo guardas cuando estés de acuerdo.</p>
-          </li>
-        </ul>
-        <p class="cloud-strip">
-          <span>Tu inventario, en la nube</span><i aria-hidden="true">·</i><span>Entras con enlace y clave</span><i aria-hidden="true">·</i><span>No depende de tu PC</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- ============ LA CAJA ============ -->
-    <section class="register photo-sec" id="caja" aria-labelledby="caja-title">
-      <div class="photo-bg">
-        <img src="assets/img/foto_caja.jpg" alt="Cajera de una ferretería grande cobrándole a un cliente con tarjeta en el punto, con la caja de pantalla táctil y pasillos llenos de herramientas y pinturas" width="1376" height="768" loading="lazy" decoding="async">
-      </div>
-      <div class="wrap register-grid">
-        <div class="register-visual">
-          <div class="ticket" aria-hidden="true">
-            <small>Caja 1</small>
-            <p class="t-row"><span>Total</span><b>24,00 USD</b></p>
-            <p class="t-row muted"><span>En Bs</span><span>tasa BCV del día</span></p>
-          </div>
-        </div>
-        <div class="register-copy">
-          <p class="eyebrow">La caja</p>
-          <h2 id="caja-title">Tu cajero cobra desde el navegador</h2>
-          <p class="sub">La caja funciona en el navegador de la computadora de tu tienda. Cada precio aparece en USD y en bolívares, con la tasa oficial del BCV del día.</p>
-          <ul class="checks">
-            <li>La mensualidad incluye <strong>hasta dos cajas</strong>.</li>
-            <li>Tus datos viven en la nube: no dependen de la PC de la tienda.</li>
-            <li>Entras con enlace y clave.</li>
-          </ul>
-          <h3 class="pay-title">Formas de pago</h3>
-          <ul class="chips">
-            <li>Efectivo</li>
-            <li>Dólares en efectivo</li>
-            <li>Punto</li>
-            <li>Pago móvil</li>
-            <li>Transferencia</li>
-            <li>Bio pago</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ NADA SE GUARDA ============ -->
-    <section class="confirm" id="confirmar" aria-labelledby="confirm-title">
-      <div class="wrap confirm-grid">
-        <div class="confirm-copy">
-          <p class="eyebrow">Tú tienes el control</p>
-          <h2 id="confirm-title">Nada se guarda hasta que digas <span class="grad">sí.</span></h2>
-          <p class="sub">Antes de cargar inventario, cambiar un precio, anotar un fiado o cerrar la caja, Banzi te muestra una ficha con el resumen. Solo cuando respondes “sí”, se guarda.</p>
-          <div class="confirm-card" aria-hidden="true">
-            <small>Cierre de caja · por confirmar</small>
-            <p>Revisa el resumen del día.</p>
-            <p class="ask">¿Cierro la caja?</p>
-            <div class="confirm-actions"><span class="yes">Sí</span><span class="no">No</span></div>
-          </div>
-        </div>
-        <div class="confirm-visual">
-          <div class="stage">
-            <img src="assets/img/caja.jpg" alt="Gaveta de caja registradora abierta con una marca verde de confirmación" width="900" height="900" loading="lazy" decoding="async" class="blend drawer-img">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ GLOBI ============ -->
-    <section class="globi" id="globi" aria-labelledby="globi-title">
-      <div class="wrap globi-grid">
-        <div class="globi-visual">
-          <img src="assets/img/globi.jpg" alt="Globi, un personaje en forma de globo de conversación con dos ojos" width="900" height="900" loading="lazy" decoding="async" class="blend globi-img">
-        </div>
-        <div class="globi-copy">
-          <p class="eyebrow">Atención</p>
-          <h2 id="globi-title">Globi te atiende por WhatsApp</h2>
-          <p class="sub">Globi es el asistente de WhatsApp de Globanzer POS. Pregúntale lo que quieras sobre el servicio: precios, cómo funciona o cómo empezar. Si hace falta, te pasa con una persona.</p>
-          <a class="btn btn-wa" href="https://wa.me/584245927067" target="_blank" rel="noopener">
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-            Habla con Globi por WhatsApp
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ LIBERTAD ============ -->
-    <section class="register photo-sec freedom" id="libertad" aria-labelledby="free-title">
-      <div class="photo-bg">
-        <img src="assets/img/foto_libertad.jpg" alt="Dueño de negocio de vacaciones en una playa del Caribe, sentado bajo una palmera, sonriendo mientras revisa su teléfono" width="1376" height="768" loading="lazy" decoding="async">
-      </div>
-      <div class="wrap register-grid">
-        <div class="register-visual">
-          <div class="ticket" aria-hidden="true">
-            <small>Banzi</small>
-            <p class="t-row"><span>Tú</span><span>¿Cuánto vendí hoy?</span></p>
-            <p class="t-row"><span>Banzi</span><b>3.126,80 USD en 74 ventas</b></p>
-          </div>
-        </div>
-        <div class="register-copy">
-          <p class="eyebrow">Libertad</p>
-          <h2 id="free-title">Tu negocio te acompaña, aunque no estés</h2>
-          <p class="sub">Desde donde estés, le preguntas a Banzi cuánto vendiste y cuánto hay. Sin llamar a nadie y sin ir a la tienda.</p>
-          <ul class="checks">
-            <li>Ventas del día, existencias y cierre de caja desde tu teléfono.</li>
-            <li>Nada se guarda hasta que digas sí.</li>
-            <li>Tu inventario, en la nube: no depende de tu PC.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PRECIOS ============ -->
-    <section class="pricing" id="precios" aria-labelledby="price-title">
-      <div class="wrap">
-        <header class="sec-head">
-          <p class="eyebrow">Precios</p>
-          <h2 id="price-title">Claro y sin sorpresas</h2>
-        </header>
-        <div class="price-grid">
-          <article class="price-card" data-tilt>
-            <h3>Instalación</h3>
-            <p class="price"><b>350</b> <span>USD</span></p>
-            <p class="per">una sola vez</p>
-            <ul>
-              <li>Instalamos tu sistema con los datos de tu negocio.</li>
-              <li>Listo hasta en 3 días hábiles.</li>
-              <li>15 días de asistencia remota y en tu negocio.</li>
-            </ul>
-          </article>
-          <article class="price-card featured" data-tilt>
-            <h3>Mensualidad</h3>
-            <p class="price"><b>120</b> <span>USD</span></p>
-            <p class="per">al mes · hasta dos cajas</p>
-            <ul>
-              <li>Banzi, tu asistente con IA en Discord.</li>
-              <li>Caja en el navegador con USD y Bs.</li>
-              <li>Tu inventario en la nube.</li>
-            </ul>
-          </article>
-        </div>
-        <div class="extras">
-          <p class="extras-title">Extras opcionales</p>
-          <ul>
-            <li><span>Caja adicional (desde la 3.ª)</span><b>+30 USD/mes</b></li>
-            <li><span>Respaldo semanal automático</span><b>20 USD/mes</b></li>
-          </ul>
-        </div>
-        <p class="note">La instalación toma hasta 3 días hábiles desde el pago y los datos. Incluye 15 días de asistencia remota y en tu negocio.</p>
-      </div>
-    </section>
-
-    <!-- ============ EMPIEZA HOY ============ -->
-    <section class="start" id="empieza" aria-labelledby="start-title">
-      <div class="wrap">
-        <div class="start-box">
-          <h2 id="start-title">Empieza hoy</h2>
-          <p class="sub">Llena la ficha de instalación con los datos de tu negocio y te escribimos por WhatsApp. Te acompañamos en todo el proceso.</p>
-          <div class="cta-row center">
-            <a class="btn btn-primary" href="formulario.html">
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4h6M9 4a1 1 0 00-1 1v1h8V5a1 1 0 00-1-1M8 6H6a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1V7a1 1 0 00-1-1h-2M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Llena la ficha en línea
-            </a>
-            <a class="btn btn-ghost" href="assets/ficha-instalacion-globanzer-pos.pdf" download>
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Descarga la ficha en PDF
-            </a>
-          </div>
-          <p class="mail">¿Dudas? Escríbenos por <a href="https://wa.me/584245927067" target="_blank" rel="noopener">WhatsApp</a> o a <a href="mailto:pos@globanzer.com">pos@globanzer.com</a></p>
-          <p class="pdf-note">La ficha en PDF (200 KB) es para quien prefiera imprimirla.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="#top"><img src="assets/img/logo.png" alt="" width="36" height="36" loading="lazy"><span>Globanzer <b>POS</b></span></a>
-        <p>Tu negocio, a un mensaje de distancia.</p>
-      </div>
-      <ul class="footer-contact">
-        <li>WhatsApp: <a href="https://wa.me/584245927067" target="_blank" rel="noopener">+58 424-592 7067</a></li>
-        <li>Correo: <a href="mailto:pos@globanzer.com">pos@globanzer.com</a></li>
-        <li><a href="terminos.html">Términos del servicio</a> · <a href="privacidad.html">Política de privacidad</a></li>
-      </ul>
     </div>
-    <div class="wrap legal">
-      <p>© 2026 Globanzer POS · Registered office: 111 N Orange Ave, Suite 800, Orlando, FL 32801</p>
+  </section>
+
+  <!-- 3. Lo que hace: la cámara avanza en profundidad por cinco escenas del mismo comercio -->
+  <section class="hace" id="hace" aria-label="Lo que hace">
+    <div class="hace-fondos" aria-hidden="true">
+      <img class="hf on" src="assets/img/fondo-mostrador.webp" alt="" loading="lazy" decoding="async">
+      <img class="hf" src="assets/img/fondo-caja.webp" alt="" loading="lazy" decoding="async">
+      <img class="hf" src="assets/img/fondo-pasillo.webp" alt="" loading="lazy" decoding="async">
+      <img class="hf" src="assets/img/fondo-entrada.webp" alt="" loading="lazy" decoding="async">
+      <img class="hf" src="assets/img/fondo-mostrador.webp" alt="" loading="lazy" decoding="async">
+      <i class="velo"></i>
     </div>
-  </footer>
+    <div class="hace-mundo">
+      <article class="esc" data-i="0">
+        <h3 class="esc-frase" data-frase>Carga tu inventario con una foto.</h3>
+        <figure class="esc-foto"><img src="assets/img/servicio-carga.webp" alt="Banzi le toma una foto a una factura en el mostrador del comercio" width="1080" height="1440" loading="lazy" decoding="async"></figure>
+        <div class="esc-panel" data-tilt="9" aria-hidden="true">
+          <div class="tilt">
+          <div class="panel p-carga">
+            <div class="p-cab"><span class="p-ico"><svg><use href="#i-doc"/></svg></span>Factura<span class="p-meta">12 productos</span></div>
+            <div class="p-fila"><span class="p-nombre">Harina de maíz 1 kg</span><span class="p-cant">+24</span><span class="etq">se suma</span></div>
+            <div class="p-fila"><span class="p-nombre">Arroz 1 kg</span><span class="p-cant">+12</span><span class="etq">se suma</span></div>
+            <div class="p-fila"><span class="p-nombre">Avena 400 g</span><span class="p-cant">+6</span><span class="etq nuevo">nuevo</span></div>
+            <div class="p-pie"><span>9 se suman · 3 nuevos</span><span class="ok"><svg><use href="#i-check"/></svg></span></div>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="esc" data-i="1">
+        <h3 class="esc-frase" data-frase>Cobra en bolívares y en dólares.</h3>
+        <figure class="esc-foto"><img src="assets/img/servicio-cobra.webp" alt="Banzi con el pulgar arriba junto al punto de venta del comercio" width="1080" height="1440" loading="lazy" decoding="async"></figure>
+        <div class="esc-panel" data-tilt="9" aria-hidden="true">
+          <div class="tilt">
+          <div class="panel p-venta">
+            <div class="p-cab"><span class="p-ico"><svg><use href="#i-bolsa"/></svg></span>Venta<span class="p-meta">3 productos</span></div>
+            <div class="p-total"><span data-cuenta="6.50">6,50</span> $</div>
+            <div class="pagos">
+              <span class="pago"><b>Bs.</b><small>Pago móvil</small><span class="ok"><svg><use href="#i-check"/></svg></span></span>
+              <span class="pago"><b>$</b><small>Efectivo</small><span class="ok"><svg><use href="#i-check"/></svg></span></span>
+            </div>
+            <div class="p-pie"><span>Cobrado</span><span class="ok"><svg><use href="#i-check"/></svg></span></div>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="esc" data-i="2">
+        <h3 class="esc-frase" data-frase>El fiado, sin cuaderno.</h3>
+        <figure class="esc-foto"><img src="assets/img/servicio-fiado.webp" alt="Banzi con una tableta junto a un cuaderno de fiado cerrado, en el mostrador" width="1080" height="1440" loading="lazy" decoding="async"></figure>
+        <div class="esc-panel" data-tilt="9" aria-hidden="true">
+          <div class="tilt">
+          <div class="panel p-fiado">
+            <div class="p-cab"><span class="p-ico"><svg><use href="#i-cuaderno"/></svg></span>Fiado<span class="p-meta">cuenta</span></div>
+            <div class="p-fila"><span class="p-nombre">Debía</span><span class="p-valor">20,00 $</span></div>
+            <div class="p-fila abono"><span class="p-nombre">Abonó</span><span class="p-valor">− 5,00 $</span></div>
+            <div class="p-fila"><span class="p-nombre"><b>Queda</b></span><span class="p-valor"><b><span data-cuenta="15.00" data-desde="20">15,00</span> $</b></span></div>
+            <div class="barra-fiado"><i></i></div>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="esc" data-i="3">
+        <h3 class="esc-frase" data-frase>El cierre del día, en tu teléfono.</h3>
+        <figure class="esc-foto"><img src="assets/img/servicio-cierre.webp" alt="Banzi sentado en el mostrador al final de la tarde, con el teléfono en la mano" width="1080" height="1440" loading="lazy" decoding="async"></figure>
+        <div class="esc-panel" data-tilt="9" aria-hidden="true">
+          <div class="tilt">
+          <div class="panel p-cierre">
+            <div class="p-cab"><span class="p-ico"><svg><use href="#i-barras"/></svg></span>Cierre del día<span class="p-meta">hoy</span></div>
+            <div class="graf"><i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:41%"></i><i style="--h:66%"></i><i style="--h:58%"></i><i style="--h:74%"></i><i class="hoy" style="--h:92%"></i></div>
+            <div class="p-pie"><span>Cuadra</span><span class="ok"><svg><use href="#i-check"/></svg></span></div>
+          </div>
+          </div>
+        </div>
+      </article>
+      <article class="esc" data-i="4">
+        <h3 class="esc-frase" data-frase>Nada se guarda sin tu sí.</h3>
+        <figure class="esc-foto"><img src="assets/img/servicio-si.webp" alt="Banzi espera tu sí en un pasillo del comercio, con un globo de luz azul que dice sí" width="1080" height="1440" loading="lazy" decoding="async"></figure>
+        <div class="esc-panel" data-tilt="9" aria-hidden="true">
+          <div class="tilt">
+          <div class="panel p-si">
+            <div class="p-cab"><img class="p-avatar" src="assets/img/banzi-avatar.webp" alt="" width="28" height="28">Banzi<span class="p-meta">12 productos</span></div>
+            <div class="p-pregunta">¿Los cargo?</div>
+            <div class="p-botones"><span class="b-no">no</span><span class="b-si">sí<i class="toque"></i></span></div>
+            <div class="p-guardado"><span class="ok"><svg><use href="#i-check"/></svg></span>Guardado</div>
+          </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="hace-frases" aria-hidden="true"></div>
+    <nav class="hace-indice" aria-label="Servicios">
+      <span class="hace-cuenta"><b>01</b> / 05</span>
+      <span class="hace-marcas">
+        <button type="button" data-ir="0" aria-label="Servicio 1"></button>
+        <button type="button" data-ir="1" aria-label="Servicio 2"></button>
+        <button type="button" data-ir="2" aria-label="Servicio 3"></button>
+        <button type="button" data-ir="3" aria-label="Servicio 4"></button>
+        <button type="button" data-ir="4" aria-label="Servicio 5"></button>
+      </span>
+    </nav>
+  </section>
 
-  <!-- SVG sprite -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm.01 18.15h-.01a8.23 8.23 0 01-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.22-8.23 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></symbol>
-  </svg>
+  <!-- La playa -->
+  <section class="playa" id="playa" aria-label="Controla tu negocio con Banzi">
+    <figure class="playa-foto">
+      <picture>
+        <source media="(min-width: 1024px)" srcset="assets/img/playa-horizontal.webp" width="1920" height="1080">
+        <img src="assets/img/playa-vertical.webp" alt="Un dueño de negocio descansa en la playa con el teléfono encendido en la mano" width="1080" height="1920" loading="lazy" decoding="async">
+      </picture>
+      <!-- la pantalla del teléfono de la foto: la misma conversación, en pequeño (se ajusta a la foto en app.js) -->
+      <div class="playa-tel" aria-hidden="true">
+        <i class="mt-cab"></i>
+        <i class="mt dueno" data-paso="1"></i>
+        <i class="mt banzi" data-paso="3"></i>
+        <i class="mt dueno" data-paso="4"></i>
+        <i class="mt banzi" data-paso="6"></i>
+      </div>
+    </figure>
+    <div class="playa-globo"><h2 data-palabras>Controla tu negocio con Banzi, aunque no estés.</h2></div>
+    <p class="sr">Desde la playa, el dueño le escribe a Banzi: «¿Cómo van las ventas de hoy?». Banzi: «Hoy llevas 186,50 $ en 41 ventas.». El dueño: «¿Quién me debe?». Banzi: «3 clientes te deben 45,00 $ en total.»</p>
+    <div class="playa-chat" aria-hidden="true">
+      <div class="pc-cabeza"><img src="assets/img/banzi-avatar.webp" alt="" width="34" height="34"><b>Banzi</b><small>en línea</small></div>
+      <div class="pc-msgs">
+        <div class="pb dueno" data-paso="1">¿Cómo van las ventas de hoy?</div>
+        <div class="pb banzi escribe" data-paso="2" data-solo><i></i><i></i><i></i></div>
+        <div class="pb banzi" data-paso="3">Hoy llevas 186,50 $ en 41 ventas.</div>
+        <div class="pb dueno" data-paso="4">¿Quién me debe?</div>
+        <div class="pb banzi escribe" data-paso="5" data-solo><i></i><i></i><i></i></div>
+        <div class="pb banzi" data-paso="6">3 clientes te deben 45,00 $ en total.</div>
+      </div>
+    </div>
+  </section>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.15.0/ScrollTrigger.min.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+  <!-- Detrás de Banzi -->
+  <section class="detras" id="detras" aria-labelledby="detras-t">
+    <div class="detras-texto">
+      <h2 id="detras-t" data-palabras>Detrás de Banzi</h2>
+      <p class="detras-quien">Nelson · dueño de Globanzer POS</p>
+    </div>
+    <div class="detras-escena">
+      <figure class="detras-foto"><img src="assets/img/nelson.webp" alt="Nelson, dueño de Globanzer POS, de traje oscuro en una oficina pequeña y clara" width="1080" height="1440" loading="lazy" decoding="async"></figure>
+      <img class="detras-banzi" src="assets/img/banzi-recorte.webp" alt="" width="656" height="1238" loading="lazy" decoding="async">
+    </div>
+  </section>
+
+  <!-- 4. Precios -->
+  <section class="precios" id="precios" aria-labelledby="precios-t">
+    <div class="fondo" aria-hidden="true"><img src="assets/img/fondo-pasillo.webp" alt="" loading="lazy" decoding="async"><i class="velo"></i></div>
+    <h2 class="ojo" id="precios-t">Precios</h2>
+    <div class="precios-par">
+      <div class="precio" data-tilt="5">
+        <div class="tilt">
+          <div class="cifra"><span class="num" data-num="350">350</span><span class="unidad">USD</span></div>
+          <ul class="incluye">
+            <li><span class="ico"><svg><use href="#i-instala"/></svg></span>La instalación</li>
+            <li><span class="ico"><svg><use href="#i-una"/></svg></span>Una sola vez</li>
+            <li><span class="ico"><svg><use href="#i-calendario"/></svg></span>15 días de asistencia</li>
+          </ul>
+        </div>
+      </div>
+      <div class="precio" data-tilt="5">
+        <div class="tilt">
+          <div class="cifra"><span class="num" data-num="120">120</span><span class="unidad">USD al mes</span></div>
+          <ul class="incluye">
+            <li><span class="ico"><svg><use href="#i-cajas"/></svg></span>Incluye hasta 2 cajas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Empieza -->
+  <section class="empieza" id="empieza" aria-labelledby="empieza-t">
+    <div class="fondo" aria-hidden="true"><img src="assets/img/fondo-caja.webp" alt="" loading="lazy" decoding="async"><i class="velo"></i></div>
+    <h2 class="grande" id="empieza-t" data-palabras>Empieza</h2>
+    <div class="ficha-col">
+      <div class="panel ficha">
+        <div class="p-cab"><span class="p-ico"><svg><use href="#i-doc"/></svg></span>Ficha<span class="p-meta" data-fecha></span></div>
+        <p class="p-fila">Llena la ficha de instalación con los datos de tu negocio y te escribimos por WhatsApp. Te acompañamos en todo el proceso.</p>
+        <div class="p-pie"><a class="btn btn-azul btn-ancho" href="formulario.html">Llenar la ficha</a></div>
+      </div>
+      <a class="btn btn-claro btn-ancho" href="https://wa.me/584245927067?text=Hola%20Globi" target="_blank" rel="noopener noreferrer"><svg class="ic"><use href="#i-globo"/></svg>Habla con Globi</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- 6. Abajo -->
+<footer class="pie">
+  <a class="marca" href="#arriba"><img src="assets/img/logo.png" alt="" width="30" height="30"><span>Globanzer POS</span></a>
+  <nav class="pie-enlaces" aria-label="Legal"><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a></nav>
+  <p class="pie-dir">Dirección: 111 N Orange Ave, Suite 800, Orlando, FL 32801, Estados Unidos</p>
+  <p>© Globanzer POS</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
