@@ -20,52 +20,7 @@
   var fecha = $('[data-fecha]');
   if (fecha) fecha.textContent = 'hoy, ' + ahora.toLocaleDateString('es-VE', { day: 'numeric', month: 'short' });
 
-  /* ---------- botón flotante de WhatsApp: siempre a la vista; si algo importante pasa por debajo, sube lo justo ---------- */
-  (function botonWhatsApp() {
-    var boton = $('.wa-flota');
-    if (!boton) return;
-    var PROTEGIDOS = '.chat-si:not([hidden]), .ficha .btn, .ficha-col > .btn, .hace-marcas, .hace-cuenta, .acciones .btn, .barra .btn, .pie a';
-    var subida = 0;
-    var pedido = false;
-    function medir() {
-      pedido = false;
-      // el sitio propio del botón, sin la subida (se calcula del CSS, no del dibujo, que puede ir a mitad de la transición)
-      var cs = getComputedStyle(boton);
-      var vw = document.documentElement.clientWidth;
-      var vh = document.documentElement.clientHeight;
-      var base = { right: vw - parseFloat(cs.right), bottom: vh - parseFloat(cs.bottom) };
-      base.left = base.right - boton.offsetWidth;
-      base.top = base.bottom - boton.offsetHeight;
-      var margen = 10;
-      var cajas = $$(PROTEGIDOS).map(function (el) { return el.getBoundingClientRect(); })
-        .filter(function (c) { return c.width > 0 && c.height > 0 && c.bottom > 0 && c.top < vh; });
-      var nueva = 0;
-      // hasta tres vueltas: si al subir queda encima de otro, vuelve a subir
-      for (var k = 0; k < 3; k++) {
-        var arriba = base.top - nueva;
-        var abajo = base.bottom - nueva;
-        var choca = 0;
-        cajas.forEach(function (c) {
-          var cruzaX = c.left < base.right + margen && c.right > base.left - margen;
-          var cruzaY = c.top < abajo + margen && c.bottom > arriba - margen;
-          if (cruzaX && cruzaY) choca = Math.max(choca, abajo - c.top + margen);
-        });
-        if (!choca) break;
-        nueva += choca;
-      }
-      nueva = Math.min(nueva, vh * 0.6);
-      if (Math.abs(nueva - subida) > 0.5) {
-        subida = nueva;
-        boton.style.setProperty('--wa-y', (-subida).toFixed(1) + 'px');
-      }
-    }
-    function pedir() { if (!pedido) { pedido = true; requestAnimationFrame(medir); } }
-    window.addEventListener('scroll', pedir, { passive: true });
-    window.addEventListener('resize', pedir);
-    // el «sí» del teléfono aparece y se va con el scroll
-    new MutationObserver(pedir).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['hidden', 'class'] });
-    pedir();
-  })();
+  /* el botón flotante de WhatsApp vive en wa.js, el mismo para todas las páginas */
 
   /* ---------- la pantalla del teléfono de la playa: la misma conversación, en pequeño, encima de la pantalla de la foto ---------- */
   var playaTel = $('.playa-tel');

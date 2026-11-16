@@ -5,30 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Ficha de instalación en línea — Globanzer POS</title>
   <meta name="description" content="Llena en línea la ficha de instalación de Globanzer POS con los datos de tu negocio. Te escribimos por WhatsApp para coordinar la instalación.">
-  <meta name="theme-color" content="#0B0D12">
+  <meta name="theme-color" content="#F4F2EC">
   <meta name="robots" content="noindex">
   <link rel="icon" type="image/png" href="assets/img/logo.png">
   <link rel="apple-touch-icon" href="assets/img/logo.png">
+  <meta property="og:image" content="https://pos.globanzer.com/assets/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://pos.globanzer.com/assets/img/compartir.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Geist:wght@400..700&display=swap">
+  <link rel="stylesheet" href="assets/estilo.css">
+  <link rel="stylesheet" href="assets/paginas.css">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <header class="site-header" id="top">
-    <div class="wrap header-inner">
-      <a class="brand" href="index.html" aria-label="Globanzer POS, ir al inicio">
-        <img src="assets/img/logo.png" alt="" width="40" height="40">
-        <span>Globanzer <b>POS</b></span>
-      </a>
-      <a class="btn btn-wa btn-sm" href="https://wa.me/584245927067" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-        <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
-        <span>WhatsApp</span>
-      </a>
-    </div>
+  <!-- En la ficha la barra lleva solo la marca: un botón de «Empieza» aquí sacaría de la página y se perdería lo escrito -->
+  <header class="barra">
+    <a class="marca" href="index.html"><img src="assets/img/logo.png" alt="" width="30" height="30"><span>Globanzer POS</span></a>
   </header>
+
+  <!-- Botón flotante de WhatsApp: el mismo de la página principal; en la ficha se aparta para no tapar los campos -->
+  <a class="wa-flota" href="https://wa.me/584245927067?text=Hola%20Globi" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp" data-protegidos="main a[href], main button, .barra .btn, .pie a" data-apartar="input, textarea, select, .opt, .turnstile-box">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
 
   <main id="contenido" class="form-page">
     <div class="wrap form-wrap">
@@ -48,10 +51,10 @@
         <p>Recuerda mandarnos por WhatsApp las fotos del RIF y, si aplica, el logo y la providencia.</p>
         <div class="cta-row center">
           <a class="btn btn-wa" href="https://wa.me/584245927067" target="_blank" rel="noopener">
-            <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+            <svg class="btn-ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
             Mandar las fotos por WhatsApp
           </a>
-          <a class="btn btn-ghost" href="index.html">Volver al inicio</a>
+          <a class="btn btn-claro" href="index.html">Volver al inicio</a>
         </div>
       </div>
 
@@ -169,7 +172,7 @@
                 <input class="input" id="dueno_nombre" name="dueno_nombre" type="text" autocomplete="name" maxlength="120" required aria-describedby="dueno_nombre-err">
                 <span class="err" id="dueno_nombre-err"></span>
               </div>
-              <div class="grid-2" style="margin-top:.75rem">
+              <div class="grid-2 separado">
                 <div class="field">
                   <label for="dueno_telefono">Teléfono<span class="req-mark" aria-hidden="true">*</span></label>
                   <input class="input" id="dueno_telefono" name="dueno_telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="0414-1234567" required aria-describedby="dueno_telefono-err">
@@ -181,7 +184,7 @@
                   <span class="err" id="dueno_correo-err"></span>
                 </div>
               </div>
-              <p class="hint" style="margin-top:.75rem">Te enviamos por WhatsApp el enlace para entrar a tu canal de Discord. Solo descargas Discord en tu teléfono y entras; nosotros dejamos todo configurado.</p>
+              <p class="hint hint-suelta">Te enviamos por WhatsApp el enlace para entrar a tu canal de Discord. Solo descargas Discord en tu teléfono y entras; nosotros dejamos todo configurado.</p>
             </div>
             <fieldset class="q">
               <legend><span class="qn">13.</span>¿Otra persona hablará con el asistente?</legend>
@@ -194,8 +197,8 @@
                   <label for="otra_nombre_telefono">Nombre y teléfono</label>
                   <input class="input" id="otra_nombre_telefono" name="otra_nombre_telefono" type="text" maxlength="160">
                 </div>
-                <fieldset class="field" style="border:0;padding:0;margin-inline:0">
-                  <legend style="font-weight:600;color:var(--muted);font-size:.95rem;margin-bottom:.4rem;padding:0">Nivel</legend>
+                <fieldset class="sub">
+                  <legend>Nivel</legend>
                   <div class="opts stack">
                     <label class="opt"><input type="radio" name="otra_nivel" value="Encargado (solo consultas)">Encargado (solo consultas)</label>
                     <label class="opt"><input type="radio" name="otra_nivel" value="Dueño (todo, siempre con confirmación)">Dueño (todo, siempre con confirmación)</label>
@@ -208,11 +211,11 @@
               <span class="hint">Puedes agregar hasta 6 cajeros.</span>
               <p class="hint">Los cajeros cobran en su caja. Anular ventas, aplicar descuentos y cerrar la caja lo haces tú desde tu asistente Banzi. Si más adelante quieres darle alguno de esos permisos a un cajero, nos lo pides y lo configuramos.</p>
               <div class="cashiers" id="cashiers"></div>
-              <button type="button" class="btn btn-ghost btn-sm add-btn" id="add-cashier">+ Agregar cajero</button>
+              <button type="button" class="btn btn-claro btn-chico add-btn" id="add-cashier">+ Agregar cajero</button>
               <template id="cashier-tpl">
-                <fieldset class="cashier" style="margin:0">
-                  <legend class="cashier-head" style="width:100%;padding:0;float:left"><b>Cajero <span data-n></span></b></legend>
-                  <div style="clear:both" class="grid-2">
+                <fieldset class="cashier">
+                  <legend class="cashier-head"><b>Cajero <span data-n></span></b></legend>
+                  <div class="grid-2">
                     <div class="field">
                       <label data-for="nombre">Nombre</label>
                       <input class="input" data-k="nombre" type="text" maxlength="120" autocomplete="off">
@@ -243,8 +246,8 @@
                 <label for="recibo_nombre"><span class="qn">15.</span>Recibo de tu mensualidad: ¿a nombre de quién (razón social y RIF)?</label>
                 <input class="input" id="recibo_nombre" name="recibo_nombre" type="text" maxlength="200">
               </div>
-              <fieldset class="field" style="border:0;padding:0;margin-inline:0;margin-top:1rem">
-                <legend style="font-weight:600;color:var(--muted);font-size:.95rem;margin-bottom:.4rem;padding:0">¿Cómo pagarás?</legend>
+              <fieldset class="sub">
+                <legend>¿Cómo pagarás?</legend>
                 <div class="opts">
                   <label class="opt"><input type="radio" name="forma_pago" value="Bolívares (tasa euro del BCV)">Bolívares (tasa euro del BCV)</label>
                   <label class="opt"><input type="radio" name="forma_pago" value="Dólares en efectivo">Dólares en efectivo</label>
@@ -334,8 +337,8 @@
                   <label for="impresora_modelo">Marca y modelo</label>
                   <input class="input" id="impresora_modelo" name="impresora_modelo" type="text" maxlength="80">
                 </div>
-                <fieldset class="field" style="border:0;padding:0;margin-inline:0">
-                  <legend style="font-weight:600;color:var(--muted);font-size:.95rem;margin-bottom:.4rem;padding:0">Papel</legend>
+                <fieldset class="sub">
+                  <legend>Papel</legend>
                   <div class="opts">
                     <label class="opt"><input type="radio" name="impresora_papel" value="58 mm">58 mm</label>
                     <label class="opt"><input type="radio" name="impresora_papel" value="80 mm">80 mm</label>
@@ -351,7 +354,7 @@
               </div>
             </fieldset>
             <fieldset class="q">
-              <legend><span class="qn">24.</span>Máquina fiscal <span class="hint" style="display:inline;margin:0">(referencia; la conexión NO está incluida)</span></legend>
+              <legend><span class="qn">24.</span>Máquina fiscal <span class="hint">(referencia; la conexión NO está incluida)</span></legend>
               <div class="opts">
                 <label class="opt"><input type="radio" name="maquina_fiscal" value="No">No</label>
                 <label class="opt"><input type="radio" name="maquina_fiscal" value="Sí">Sí</label>
@@ -387,7 +390,7 @@
             </div>
             <fieldset class="q notice">
               <legend><span class="qn">27.</span>Uso del asistente incluido<span class="req-mark" aria-hidden="true">*</span></legend>
-              <p class="q-note" style="margin:0 0 .6rem" id="uso-note">Uso del asistente incluido: hasta 1000 mensajes al mes*, de los cuales hasta 150 pueden ser fotos, notas de voz o archivos. Paquete extra: 250 mensajes por 10 USD. *La cantidad varía según las fotos, notas de voz y archivos que envíes; no es una cifra fija. Detalle en el punto 6 de los <a href="terminos.html#t6" target="_blank" rel="noopener" style="color:#fff">Términos del servicio</a>.</p>
+              <p class="q-note arriba" id="uso-note">Uso del asistente incluido: el plan incluye el uso normal de un negocio: alrededor de 1.000 mensajes al mes, con un máximo de 100 al día. Las fotos, notas de voz y archivos consumen más, así que la cifra no es fija. Paquete extra: 250 mensajes por 15 USD. Detalle en el punto 6 de los <a href="terminos.html#t6" target="_blank" rel="noopener">Términos del servicio</a>.</p>
               <label class="opt ack"><input type="checkbox" id="uso_asistente" name="uso_asistente" value="Entendido" aria-describedby="uso-note uso_asistente-err"><span>Entendido</span></label>
               <span class="err" id="uso_asistente-err"></span>
             </fieldset>
@@ -412,7 +415,7 @@
               <input class="input" id="declarante" name="declarante" type="text" autocomplete="name" maxlength="120">
             </div>
           </div>
-          <div style="margin-top:1rem">
+          <div class="declaracion-check">
             <label class="opt ack"><input type="checkbox" id="declaracion" name="declaracion" value="Acepto" aria-describedby="declaracion-err"><span>Declaro que los datos de esta ficha son correctos y que leí los puntos 25, 27 y 28.<span class="req-mark" aria-hidden="true">*</span></span></label>
             <span class="err" id="declaracion-err"></span>
           </div>
@@ -422,7 +425,7 @@
           <span class="err" id="turnstile-err"></span>
 
           <div class="submit-row">
-            <button class="btn btn-primary" type="submit" id="submit-btn">
+            <button class="btn btn-azul" type="submit" id="submit-btn">
               <span class="spinner" aria-hidden="true"></span>
               <span class="btn-label">Enviar ficha</span>
             </button>
@@ -431,7 +434,7 @@
             <h2>No pudimos enviar tu ficha</h2>
             <p id="send-error-msg">Hubo un problema de conexión. Tus datos siguen en esta página: intenta de nuevo en un momento o escríbenos por WhatsApp y te ayudamos.</p>
             <a class="btn btn-wa" href="https://wa.me/584245927067?text=Hola%2C%20quiero%20enviar%20mi%20ficha%20de%20instalaci%C3%B3n%20de%20Globanzer%20POS" target="_blank" rel="noopener">
-              <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+              <svg class="btn-ic" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>
               Escríbenos por WhatsApp
             </a>
           </div>
@@ -440,27 +443,18 @@
     </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="" width="36" height="36" loading="lazy"><span>Globanzer <b>POS</b></span></a>
-        <p>Tu negocio, a un mensaje de distancia.</p>
-      </div>
-      <ul class="footer-contact">
-        <li>WhatsApp: <a href="https://wa.me/584245927067" target="_blank" rel="noopener">+58 424-592 7067</a></li>
-        <li>Correo: <a href="mailto:pos@globanzer.com">pos@globanzer.com</a></li>
-        <li><a href="terminos.html">Términos del servicio</a> · <a href="privacidad.html">Política de privacidad</a></li>
-      </ul>
-    </div>
-    <div class="wrap legal">
-      <p>© 2026 Globanzer POS · Registered office: 111 N Orange Ave, Suite 800, Orlando, FL 32801</p>
-    </div>
+  <footer class="pie">
+    <a class="marca" href="index.html"><img src="assets/img/logo.png" alt="" width="30" height="30" loading="lazy"><span>Globanzer POS</span></a>
+    <nav class="pie-enlaces" aria-label="Legal"><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a></nav>
+    <p class="pie-dir">Dirección: 111 N Orange Ave, Suite 800, Orlando, FL 32801, Estados Unidos</p>
+    <p>© Globanzer POS</p>
   </footer>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 004.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm.01 18.15h-.01a8.23 8.23 0 01-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.7 8.22-8.23 8.22zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></symbol>
   </svg>
 
+  <script src="assets/wa.js"></script>
   <script src="assets/js/ficha.js" defer></script>
 </body>
 </html>

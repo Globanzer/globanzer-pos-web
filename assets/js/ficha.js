@@ -97,7 +97,7 @@
       if (!window.turnstile) return;
       tsWidget = window.turnstile.render(tsBox, {
         sitekey: siteKey,
-        theme: "dark",
+        theme: "light",
         language: "es",
         action: "ficha",
         callback: function () { tsErr.textContent = ""; },
