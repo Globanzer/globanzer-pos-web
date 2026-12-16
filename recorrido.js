@@ -5,7 +5,7 @@ const responses = {
   sales: ['Ventas de hoy', '186,50 USD', '41 ventas registradas'],
   credit: ['Fiado por cobrar', '45,00 USD', '3 clientes con saldo pendiente']
 };
-const queryButtons = projection.querySelectorAll('[data-query]');
+const queryButtons = projection.querySelectorAll('button[data-query]');
 const result = projection.querySelector('.console-result');
 const field = projection.querySelector('.holo-field');
 const title = result.querySelector('[data-view-title]');
@@ -27,6 +27,62 @@ const entry = new IntersectionObserver(entries => {
   entry.disconnect();
 }, { threshold: .28 });
 entry.observe(projection);
+
+function trackHologram() {
+  const tour = projection.closest('.tour');
+  const lens = projection.querySelector('.holo-lens');
+  const portrait = projection.querySelector('.banzi-placa');
+  const image = lens.querySelector('image');
+  const horizontal = lens.querySelector('.holo-x');
+  const vertical = lens.querySelector('.holo-y');
+  const enabled = matchMedia('(any-hover:hover) and (any-pointer:fine) and (prefers-reduced-motion:no-preference)');
+  let x = 0, y = 0, targetX = 0, targetY = 0;
+  let frame = 0, lastTime = 0;
+
+  function render(time) {
+    const follow = 1 - Math.exp(-Math.min(time - lastTime, 40) / 85);
+    lastTime = time;
+    x += (targetX - x) * follow;
+    y += (targetY - y) * follow;
+    const settled = Math.abs(x - targetX) + Math.abs(y - targetY) < .002;
+    if (settled) { x = targetX; y = targetY; }
+    // Displacement samples backwards. A negative scale moves the light toward the pointer.
+    horizontal.setAttribute('scale', (-158 * x).toFixed(2));
+    vertical.setAttribute('scale', (-124 * y).toFixed(2));
+    lens.classList.toggle('is-tracking', x !== 0 || y !== 0);
+    frame = settled ? 0 : requestAnimationFrame(render);
+  }
+
+  function aim(nextX, nextY) {
+    if (nextX === targetX && nextY === targetY) return;
+    targetX = nextX;
+    targetY = nextY;
+    if (!frame) {
+      lastTime = performance.now();
+      frame = requestAnimationFrame(render);
+    }
+  }
+  function rest() { aim(0, 0); }
+  tour.addEventListener('pointermove', event => {
+    if (!enabled.matches || event.pointerType === 'touch' || projection.hidden) return;
+    const rect = lens.getBoundingClientRect();
+    if (!rect.width || !rect.height) return rest();
+    const offsetX = ((event.clientX - rect.left) / rect.width - .5) / .475;
+    const offsetY = ((event.clientY - rect.top) / rect.height - .44) / .45;
+    if (offsetX * offsetX + offsetY * offsetY > 1) return rest();
+    if (!portrait.complete || !portrait.naturalWidth) return;
+    if (!image.hasAttribute('href')) image.setAttribute('href', portrait.currentSrc);
+    aim(offsetX, offsetY);
+  }, { passive:true });
+  tour.addEventListener('pointerleave', rest);
+  tour.addEventListener('pointercancel', rest);
+  tour.addEventListener('toggle', rest, true);
+  window.addEventListener('blur', rest);
+  window.addEventListener('scroll', rest, { passive:true });
+  window.addEventListener('resize', rest);
+  enabled.addEventListener('change', rest);
+}
+trackHologram();
 const descriptions = {
   carga: 'Banzi revisando el inventario en el mostrador',
   cierre: 'Banzi en la tienda al cierre del día'

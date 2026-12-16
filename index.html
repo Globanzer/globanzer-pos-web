@@ -10,6 +10,16 @@
     <div class="projection-stage">
       <div class="silicon-landscape">
         <img class="banzi-placa" src="assets/banzi-cerebro-4k.jpg" alt="Banzi de cuerpo completo sobre una placa de IA, con un cerebro holográfico sobre la palma." loading="lazy">
+        <svg class="holo-lens" viewBox="0 0 770 666" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="holo-depth" filterUnits="userSpaceOnUse" x="0" y="0" width="770" height="666" color-interpolation-filters="sRGB">
+              <feImage href="assets/profundidad-holograma.svg" x="0" y="0" width="770" height="666" result="relieve"/>
+              <feDisplacementMap class="holo-x" in="SourceGraphic" in2="relieve" xChannelSelector="R" yChannelSelector="B" scale="0" result="horizontal"/>
+              <feDisplacementMap class="holo-y" in="horizontal" in2="relieve" xChannelSelector="B" yChannelSelector="G" scale="0"/>
+            </filter>
+          </defs>
+          <g filter="url(#holo-depth)"><image x="-4360" y="-315" width="5440" height="3060"/></g>
+        </svg>
         <div class="holo-field" data-query="stock" aria-hidden="true">
           <i class="holo-focus"></i>
         </div>

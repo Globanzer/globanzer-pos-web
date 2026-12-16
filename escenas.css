@@ -182,6 +182,16 @@ html:not(.scroll-ready) .pc-msgs > .escribe { display: none; }
 .projection-stage { overflow:clip; }
 .silicon-landscape { position:relative; }
 .banzi-placa { display:block; width:100%; height:auto; }
+/* Coordinates in the original 5440 × 3060 photograph, including its mobile crop. */
+.holo-lens {
+  position:absolute; left:calc(100% * 4360 / 5440); top:calc(100% * 315 / 3060);
+  width:calc(100% * 770 / 5440); height:calc(100% * 666 / 3060);
+  pointer-events:none; overflow:hidden; visibility:hidden;
+  mask-image:radial-gradient(ellipse 49% 48% at 50% 44%, black 80%, transparent 100%);
+}
+@media (any-hover:hover) and (any-pointer:fine) and (prefers-reduced-motion:no-preference) {
+  .holo-lens.is-tracking { visibility:visible; }
+}
 .holo-field {
   position:absolute; width:12%; height:15%; left:81%; top:13%;
   pointer-events:none;
