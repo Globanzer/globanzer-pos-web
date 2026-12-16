@@ -103,7 +103,7 @@ html:not(.scroll-ready) .pc-msgs > .escribe { display: none; }
 }
 /* El retrato conserva el fotograma completo y su iluminación de estudio. */
 .stage.portrait { background: #e6dbcd; isolation: isolate; }
-.portrait::before { content: ''; position: absolute; inset: -7%; background: url(assets/entrega-inicio.webp) center / cover; filter: blur(18px); }
+.portrait::before { content: ''; position: absolute; inset: -7%; background: url(assets/banzi-glopos-inicio.webp) center / cover; filter: blur(18px); }
 .banzi-photo { position:absolute; top:-10%; left:50%; transform:translateX(-50%); height:120%; width:auto; mask-image:linear-gradient(90deg,transparent,black 18% 82%,transparent); }
 .portrait figcaption { z-index: 1; }
 .mobile-report { position: relative; isolation: isolate; overflow:hidden; background:#142139; color:white; }
