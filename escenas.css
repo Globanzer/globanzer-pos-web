@@ -183,6 +183,11 @@ html:not(.scroll-ready) .pc-msgs > .escribe { display: none; }
 .silicon-landscape { position:relative; }
 .banzi-placa { display:block; width:100%; height:auto; }
 /* Coordinates in the original 5440 × 3060 photograph, including its mobile crop. */
+.banzi-gaze {
+  position:absolute; left:calc(100% * 3540 / 5440); top:calc(100% * 510 / 3060);
+  width:calc(100% * 790 / 5440); height:calc(100% * 475 / 3060);
+  pointer-events:none; visibility:hidden;
+}
 .holo-lens {
   position:absolute; left:calc(100% * 4360 / 5440); top:calc(100% * 315 / 3060);
   width:calc(100% * 770 / 5440); height:calc(100% * 666 / 3060);
@@ -191,6 +196,9 @@ html:not(.scroll-ready) .pc-msgs > .escribe { display: none; }
 }
 @media (any-hover:hover) and (any-pointer:fine) and (prefers-reduced-motion:no-preference) {
   .holo-lens.is-tracking { visibility:visible; }
+  .banzi-gaze { transition:visibility 0s 180ms; }
+  .banzi-gaze.is-looking { visibility:visible; transition-delay:0s; }
+  .gaze-lights { transition:transform 170ms cubic-bezier(.18,.68,.27,1); }
 }
 .holo-field {
   position:absolute; width:12%; height:15%; left:81%; top:13%;

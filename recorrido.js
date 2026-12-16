@@ -28,11 +28,14 @@ const entry = new IntersectionObserver(entries => {
 }, { threshold: .28 });
 entry.observe(projection);
 
-function trackHologram() {
+function trackBanzi() {
   const tour = projection.closest('.tour');
   const lens = projection.querySelector('.holo-lens');
   const portrait = projection.querySelector('.banzi-placa');
   const image = lens.querySelector('image');
+  const gaze = projection.querySelector('.banzi-gaze');
+  const lights = gaze.querySelector('.gaze-lights');
+  const eyeImage = lights.querySelector('image');
   const horizontal = lens.querySelector('.holo-x');
   const vertical = lens.querySelector('.holo-y');
   const enabled = matchMedia('(any-hover:hover) and (any-pointer:fine) and (prefers-reduced-motion:no-preference)');
@@ -62,15 +65,31 @@ function trackHologram() {
       frame = requestAnimationFrame(render);
     }
   }
-  function rest() { aim(0, 0); }
+  function lookAt(clientX, clientY) {
+    const visor = gaze.getBoundingClientRect();
+    if (!visor.width) return;
+    // Aim from the midpoint of the two LEDs, with bounded travel in the original photo.
+    const dx = clientX - (visor.left + visor.width * 413 / 790);
+    const dy = clientY - (visor.top + visor.height * 236.5 / 475);
+    const distance = Math.hypot(dx, dy, visor.width * .54);
+    if (!eyeImage.hasAttribute('href')) eyeImage.setAttribute('href', portrait.currentSrc);
+    gaze.classList.add('is-looking');
+    lights.style.transform = `translate(${(42 * dx / distance).toFixed(2)}px, ${(29 * dy / distance).toFixed(2)}px)`;
+  }
+  function rest() {
+    aim(0, 0);
+    gaze.classList.remove('is-looking');
+    lights.style.removeProperty('transform');
+  }
   tour.addEventListener('pointermove', event => {
-    if (!enabled.matches || event.pointerType === 'touch' || projection.hidden) return;
+    if (!enabled.matches || event.pointerType === 'touch' || projection.hidden) return rest();
+    if (!portrait.complete || !portrait.naturalWidth) return;
+    lookAt(event.clientX, event.clientY);
     const rect = lens.getBoundingClientRect();
     if (!rect.width || !rect.height) return rest();
     const offsetX = ((event.clientX - rect.left) / rect.width - .5) / .475;
     const offsetY = ((event.clientY - rect.top) / rect.height - .44) / .45;
-    if (offsetX * offsetX + offsetY * offsetY > 1) return rest();
-    if (!portrait.complete || !portrait.naturalWidth) return;
+    if (offsetX * offsetX + offsetY * offsetY > 1) return aim(0, 0);
     if (!image.hasAttribute('href')) image.setAttribute('href', portrait.currentSrc);
     aim(offsetX, offsetY);
   }, { passive:true });
@@ -82,7 +101,7 @@ function trackHologram() {
   window.addEventListener('resize', rest);
   enabled.addEventListener('change', rest);
 }
-trackHologram();
+trackBanzi();
 const descriptions = {
   carga: 'Banzi revisando el inventario en el mostrador',
   cierre: 'Banzi en la tienda al cierre del día'
